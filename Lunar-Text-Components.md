@@ -8,26 +8,26 @@ Responsible for the start/end notifications as well as the name displayed in the
 
 ```json
 "text_components": {
-		"end_notification": {
-			"component": {
-				"key": "enhancedcelestials.notification.blood_moon.set"
-			},
-			"type": "CHAT"
+	"end_notification": {
+		"component": {
+			"key": "enhancedcelestials.notification.blood_moon.set"
 		},
-		"name": {
-			"key": "enhancedcelestials.name.blood_moon",
+		"type": "CHAT"
+		},
+	"name": {
+		"key": "enhancedcelestials.name.blood_moon",
+		"style": {
+			"color": "ff5555"
+		}
+	},
+	"start_notification": {
+		"component": {
+			"key": "enhancedcelestials.notification.blood_moon.rise",
 			"style": {
 				"color": "ff5555"
 			}
 		},
-		"start_notification": {
-			"component": {
-				"key": "enhancedcelestials.notification.blood_moon.rise",
-				"style": {
-					"color": "ff5555"
-				}
-			},
-			"type": "CHAT"
-		}
+		"type": "CHAT"
 	}
+}
 ```
