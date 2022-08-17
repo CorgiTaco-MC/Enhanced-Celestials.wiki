@@ -12,7 +12,20 @@ Defines mob spawning information.
 		"axolotls": [],
 		"creature": [],
 		"misc": [],
-		"monster": [],
+		"monster": [
+			{
+			   "type": "minecraft:spider",
+          		   "weight": 100,
+          		   "minCount": 4,
+	 		   "maxCount": 4
+			},
+			{
+			  "type": "minecraft:zombie",
+			  "weight": 95,
+			  "minCount": 4,
+			  "maxCount": 4
+			}
+		],
 		"underground_water_creature": [],
 		"water_ambient": [],
 		"water_creature": []
