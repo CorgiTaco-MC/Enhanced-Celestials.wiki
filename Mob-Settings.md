@@ -7,25 +7,36 @@ Defines Mob Spawning properties.
 
 ## Example
 ```json
-"lunar_spawn_settings": {
-	"force_surface_spawning": true,
-	"slimes_spawn_everywhere": false,
-	"spawn_costs": { },
-	"mob_spawn_settings": {
+"mob_spawn_settings": {
+	"spawners": {
 		"ambient": [],
 		"axolotls": [],
 		"creature": [],
 		"misc": [],
-		"monster": [],
+		"monster": [
+			{
+			   "type": "minecraft:spider",
+          		   "weight": 100,
+          		   "minCount": 4,
+	 		   "maxCount": 4
+			},
+			{
+			  "type": "minecraft:zombie",
+			  "weight": 95,
+			  "minCount": 4,
+			  "maxCount": 4
+			}
+		],
 		"underground_water_creature": [],
 		"water_ambient": [],
 		"water_creature": []
 	},
-	"use_biome_spawn_settings": true
+	"spawn_costs": {
+		"minecraft:skeleton": {
+			"energy_budget": 0.7,
+			"charge": 0.15
+		}
 	},
-	"mob_effects": [],
-	"spawn_category_multiplier": {
-		"monster": 4.5
-	}
+	"creature_spawn_probability": 1.0
 }
 ```
