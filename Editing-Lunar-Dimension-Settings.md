@@ -2,16 +2,16 @@ Controls dimension-wide settings and the default lunar event that's used when ot
 
 The data pack location for lunar dimension settings is found in the following location: `data/<dimension namespace>/lunar/dimension_settings/<dimension path>`. 
 
-### Examples
-* To set the Overworld's lunar settings you'd do: `data/minecraft/lunar/dimension_settings/overworld`.
-* To set the Aether's lunar settings you'd do: `data/aether/lunar/dimension_settings/aether`.
-
-
 * `default` - Lunar Event ID Reference
 * `tracked_past_events_max_count` - Integer value that lets you specify how many past events can be tracked before they're permanently deleted. This value is 100 in the overworld.
 * `day_length` - How long an MC day is, this value is 24000 in the Overworld.
 * `year_length_in_days` - How long the lunar year is or how far ahead future events are calculated. This value is 100 in the Overworld
 * `min_days_between_all_events` - How many days between any which event. This value is 100 in the Overworld.
+
+## Data pack Path Examples
+* To set the Overworld's lunar settings you'd do: `data/minecraft/lunar/dimension_settings/overworld`.
+* To set the Aether's lunar settings you'd do: `data/aether/lunar/dimension_settings/aether`.
+
 
 ## Example
 ```json
