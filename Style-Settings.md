@@ -7,3 +7,17 @@ All fields are optional.
 * `strikethrough`- true/false if the style is strikethrough.
 * `obfuscated` - true/false if the style is obfuscated.
 * `click_event` - Uses Click Event Settings.
+
+```json
+"style": {
+	"color": "ff5555",
+	"italic": false,
+	"underlined": false,
+	"strikethrough": false,
+	"obfuscated": false,
+	"click_event": {
+		"action": "OPEN_URL",
+		"value": "https://github.com/CorgiTaco/Enhanced-Celestials/wiki/"
+	}
+}
+```
