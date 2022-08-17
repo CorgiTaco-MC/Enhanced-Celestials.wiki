@@ -8,7 +8,7 @@ The data pack location for lunar dimension settings is found in the following lo
 * `year_length_in_days` - How long the lunar year is or how far ahead future events are calculated. This value is 100 in the Overworld
 * `min_days_between_all_events` - How many days between any which event. This value is 100 in the Overworld.
 
-## Data pack Path Examples
+## Data pack file path examples
 * To set the Overworld's lunar settings you'd do: `data/minecraft/lunar/dimension_settings/overworld`.
 * To set the Aether's lunar settings you'd do: `data/aether/lunar/dimension_settings/aether`.
 
