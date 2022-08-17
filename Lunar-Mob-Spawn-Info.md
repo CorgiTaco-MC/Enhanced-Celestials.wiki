@@ -30,7 +30,12 @@ Defines mob spawning information.
 		"water_ambient": [],
 		"water_creature": []
 	},
-	"spawn_costs": {},
+	"spawn_costs": {
+		"minecraft:skeleton": {
+			"energy_budget": 0.7,
+			"charge": 0.15
+		}
+	},
 	"creature_spawn_probability": 1.0
 }
 ```
