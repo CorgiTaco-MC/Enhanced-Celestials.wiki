@@ -3,7 +3,7 @@
 ```json
 "mob_effects": [
 	{
-	  "mob_effect" {
+	  "mob_effect": {
 	  "ambient": true,
 	  "amplifier": 4,
 	  "duration_in_ticks": 1210,
