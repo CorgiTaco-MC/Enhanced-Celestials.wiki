@@ -10,5 +10,5 @@ Drop related settings
 		"#minecraft:sand": 4.0,
 		"#c:end_stone": 4.0
 	}
-},
+}
 ```
