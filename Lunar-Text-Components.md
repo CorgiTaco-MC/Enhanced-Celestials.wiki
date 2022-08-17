@@ -8,7 +8,7 @@ Responsible for the start/end notifications as well as the name displayed in the
 
 ```json
 "text_components": {
-		"endNotification": {
+		"end_notification": {
 			"component": {
 				"key": "enhancedcelestials.notification.blood_moon.set"
 			},
@@ -20,7 +20,7 @@ Responsible for the start/end notifications as well as the name displayed in the
 				"color": "ff5555"
 			}
 		},
-		"startNotification": {
+		"start_notification": {
 			"component": {
 				"key": "enhancedcelestials.notification.blood_moon.rise",
 				"style": {
