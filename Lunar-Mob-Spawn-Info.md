@@ -16,7 +16,6 @@ Defines mob spawning information.
 		"underground_water_creature": [],
 		"water_ambient": [],
 		"water_creature": []
-		}
 	}
 }
 ```
