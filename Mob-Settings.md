@@ -4,3 +4,5 @@ Defines Mob Spawning properties.
 * `lunar_spawn_settings` - Lunar Mob Spawn Info.
 * `mob_effects` - Applies a Mob Effect for the given entity filter.
 * `blocks_sleeping` - If the entity filter passes, sleeping is blocked.
+
+## Example
