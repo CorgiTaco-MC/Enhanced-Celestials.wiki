@@ -3,7 +3,7 @@ Controls dimension-wide settings and the default lunar event that's used when ot
 The data pack location for lunar dimension settings is found in the following location: `data/<dimension namespace>/lunar/dimension_settings/<dimension path>`. 
 
 * `default` - Lunar Event ID Reference
-* `tracked_past_events_max_count` - Integer value that lets you specify how many past events can be tracked before they're permanently deleted. This value is 100 in the overworld.
+* `tracked_past_events_max_count` - How many past events can be tracked before they're permanently deleted. This value is 100 in the overworld.
 * `day_length` - How long an MC day is, this value is 24000 in the Overworld.
 * `year_length_in_days` - How long the lunar year is or how far ahead future events are calculated. This value is 100 in the Overworld
 * `min_days_between_all_events` - How many days between any which event. This value is 100 in the Overworld.
