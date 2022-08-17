@@ -13,7 +13,7 @@ Responsible for the start/end notifications as well as the name displayed in the
 			"key": "enhancedcelestials.notification.blood_moon.set"
 		},
 		"type": "CHAT"
-		},
+	},
 	"name": {
 		"key": "enhancedcelestials.name.blood_moon",
 		"style": {
