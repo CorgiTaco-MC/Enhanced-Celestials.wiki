@@ -59,3 +59,18 @@ Use Entity Filters to determine the type of entity.
 	"type": "enhancedcelestials:multi"
 }
 ```
+
+# Inverse Filter
+```json
+{
+	"config": {
+		"filter": {
+			"config": {
+				"tag": "#minecraft:skeletons"
+			},
+			"type": "enhancedcelestials:by_tag"
+		}
+	}
+	"type": "enhancedcelestials:inverse"
+}
+```
