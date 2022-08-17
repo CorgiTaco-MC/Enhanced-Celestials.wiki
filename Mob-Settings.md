@@ -11,7 +11,7 @@ Defines Mob Spawning properties.
 			"force_surface_spawning": true,
 			"slimes_spawn_everywhere": false,
 			"spawn_costs": { },
-			"spawners": {
+			"mob_spawn_settings": {
 				"ambient": [],
 				"axolotls": [],
 				"creature": [],
