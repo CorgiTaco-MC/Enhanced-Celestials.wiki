@@ -16,6 +16,8 @@ Defines mob spawning information.
 		"underground_water_creature": [],
 		"water_ambient": [],
 		"water_creature": []
-	}
+	},
+	"spawn_costs": {},
+	"creature_spawn_probability": 1.0
 }
 ```
