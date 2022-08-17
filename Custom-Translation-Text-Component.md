@@ -1,0 +1,3 @@
+* `key` - The lang file's key.
+* `style` - Uses [Style Settings](https://github.com/CorgiTaco/Enhanced-Celestials/wiki/Style-Settings).
+* `args` - Uses a list of other [Custom Translation Text Component]()s.
