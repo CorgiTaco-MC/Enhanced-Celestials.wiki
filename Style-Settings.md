@@ -8,6 +8,8 @@ All fields are optional.
 * `obfuscated` - true/false if the style is obfuscated.
 * `click_event` - Uses Click Event Settings.
 
+## Example
+
 ```json
 "style": {
 	"color": "ff5555",
