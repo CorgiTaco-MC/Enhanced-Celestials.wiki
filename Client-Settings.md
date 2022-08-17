@@ -6,6 +6,7 @@ Client settings have the following data fields:
 * `moon_texture_location` - A string/text resource pack path to a moon texture, defaults to `minecraft:textures/environment/moon_phases.png` if unspecified. Example: `minecraft:textures/environment/moon_phases.png`.
 * `sound_track` - A string/text resource location to a **registered internally** sound event.
 
+## Example
 ```json
 	"client_settings": {
 		"color_settings": {
