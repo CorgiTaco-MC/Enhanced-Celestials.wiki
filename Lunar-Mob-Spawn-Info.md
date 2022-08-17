@@ -3,3 +3,20 @@ Defines mob spawning information.
 * `force_surface_spawning` - `true`/`false` to use force mob spawns on the surface.
 * `slimes_spawn_everywhere` - `true`/`false` to allow slimes to spawn everywhere if their spawning rules meet the requirement. Disregards full moon settings used in swamps and slime chunks.
 * `mob_spawn_settings` - Uses [Mob Spawn Settings](https://github.com/CorgiTaco/Enhanced-Celestials/wiki/Mob-Spawn-Settings).
+
+## Example
+```json
+"mob_spawn_settings": {
+	"spawners": {
+		"ambient": [],
+		"axolotls": [],
+		"creature": [],
+		"misc": [],
+		"monster": [],
+		"underground_water_creature": [],
+		"water_ambient": [],
+		"water_creature": []
+		}
+	}
+}
+```
