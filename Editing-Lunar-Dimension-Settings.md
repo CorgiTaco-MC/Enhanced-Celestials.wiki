@@ -12,3 +12,14 @@ The data pack location for lunar dimension settings is found in the following lo
 * `day_length` - How long an MC day is, this value is 24000 in the Overworld.
 * `year_length_in_days` - How long the lunar year is or how far ahead future events are calculated. This value is 100 in the Overworld
 * `min_days_between_all_events` - How many days between any which event. This value is 100 in the Overworld.
+
+## Example
+```json
+{
+	"day_length": 24000,
+	"default": "enhancedcelestials:default",
+	"min_days_between_all_events": 2,
+	"tracked_past_events_max_count": 100,
+	"year_length_in_days": 100
+}
+```
