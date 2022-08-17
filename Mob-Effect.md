@@ -12,8 +12,9 @@
 	  "visible": false
 	  },
 	  "filter": {
-		  "type": "enhancedcelestials:any",
-		  "config": { }
+		  "config": {
+		  },
+		  "type": "enhancedcelestials:any"
 	  }
 	}
 ]
