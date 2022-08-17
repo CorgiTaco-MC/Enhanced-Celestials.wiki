@@ -8,6 +8,7 @@ Use Entity Filters to determine the type of entity.
 }
 ```
 # By Entity Type Filter
+* Filters an entity by its registry ID.
 ```json
 {
 	"config": {
@@ -18,6 +19,7 @@ Use Entity Filters to determine the type of entity.
 ```
 
 # By Type Tag Filter
+* Filters an entity by any tag it's in.
 ```json
 {
 	"config": {
@@ -28,6 +30,7 @@ Use Entity Filters to determine the type of entity.
 ```
 
 # By Mob Category Filter
+* Filters entities by their mob category.
 ```json
 {
 	"config": {
@@ -38,6 +41,7 @@ Use Entity Filters to determine the type of entity.
 ```
 
 # Multi Filter
+* Filter comprised of other filters.
 ```json
 {
 	"config": {
@@ -61,6 +65,7 @@ Use Entity Filters to determine the type of entity.
 ```
 
 # Inverse Filter
+* Flips a filter.
 ```json
 {
 	"config": {
