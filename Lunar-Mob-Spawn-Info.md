@@ -9,16 +9,18 @@ Defines mob spawning information.
 "lunar_spawn_settings": {
 	"force_surface_spawning": true,
 	"slimes_spawn_everywhere": false,
-	"spawn_costs": { },
-	"spawners": {
-		"ambient": [],
-		"axolotls": [],
-		"creature": [],
-		"misc": [],
-		"monster": [],
-		"underground_water_creature": [],
-		"water_ambient": [],
-		"water_creature": []
+	"mob_spawn_settings": {
+		"spawn_costs": { },
+		"spawners": {
+			"ambient": [],
+			"axolotls": [],
+			"creature": [],
+			"misc": [],
+			"monster": [],
+			"underground_water_creature": [],
+			"water_ambient": [],
+			"water_creature": []
+		}
 	},
 	"use_biome_spawn_settings": true
 }
