@@ -10,9 +10,7 @@ Client settings have the following data fields:
 ```json
 	"client_settings": {
 		"color_settings": {
-			"moon_texture_blend_strength": 0.6,
 			"moon_texture_color": "ff0000",
-			"skyLight_blend_strength": 0.6,
 			"sky_light_color": "ff0000"
 		},
 		"moon_size": 20.0,
