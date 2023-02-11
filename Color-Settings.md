@@ -7,9 +7,7 @@ Defines color information
 ## Example
 ```json
 "color_settings": {
-	"moonTextureBlendStrength": 0.6,
 	"moonTextureColor": "ff0000",
-	"skyLightBlendStrength": 0.6,
 	"skyLightColor": "ff0000"
 }
 ```
