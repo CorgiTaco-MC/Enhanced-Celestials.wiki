@@ -20,6 +20,7 @@ The data pack location for lunar dimension settings is found in the following lo
 	"day_length": 24000,
 	"default": "enhancedcelestials:default",
 	"min_days_between_all_events": 2,
+	"requires_clear_skies": true,
 	"tracked_past_events_max_count": 100,
 	"year_length_in_days": 100
 }
