@@ -7,6 +7,7 @@ The data pack location for lunar dimension settings is found in the following lo
 * `day_length` - How long an MC day is, this value is 24000 in the Overworld.
 * `year_length_in_days` - How long the lunar year is or how far ahead future events are calculated. This value is 100 in the Overworld
 * `min_days_between_all_events` - How many days between any which event. This value is 100 in the Overworld.
+* `requires_clear_skies`- Whether to only apply Lunar Event effects when skies are clear. If this is true and it rains, lunar effects will not function. The value is `true` in the overworld.
 
 ## Data pack file path examples
 * To set the Overworld's lunar settings you'd do: `data/minecraft/lunar/dimension_settings/overworld`.
