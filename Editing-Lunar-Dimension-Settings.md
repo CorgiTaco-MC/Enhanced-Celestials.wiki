@@ -1,6 +1,6 @@
 Controls dimension-wide settings and the default lunar event that's used when other events are not active.
 
-The data pack location for lunar dimension settings is found in the following location: `data/<dimension namespace>/lunar/dimension_settings/<dimension path>`. 
+The data pack location for lunar dimension settings is found in the following location: `data/<dimension namespace>/enhancedcelestials/lunar/dimension_settings/<dimension path>`. 
 
 * `default` - Lunar Event ID Reference. This value is `enhancedcelestials:default` in the Overworld by default.
 * `tracked_past_events_max_count` - How many past events can be tracked before they're permanently deleted. This value is `100` in the Overworld by default.
