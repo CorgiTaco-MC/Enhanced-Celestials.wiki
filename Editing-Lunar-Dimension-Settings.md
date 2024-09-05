@@ -10,8 +10,8 @@ The data pack location for lunar dimension settings is found in the following lo
 * `requires_clear_skies`- Whether to only apply Lunar Event effects when skies are clear. If this is true and it rains, lunar effects will not function. This value is `true` in the Overworld by default.
 
 ## Data pack file path examples
-* To set the Overworld's lunar settings you'd do: `data/minecraft/lunar/dimension_settings/overworld`.
-* To set the Aether's lunar settings you'd do: `data/aether/lunar/dimension_settings/aether`.
+* To set the Overworld's lunar settings you'd do: `data/minecraft/enhancedcelestials/lunar/dimension_settings/overworld`.
+* To set the Aether's lunar settings you'd do: `data/aether/enhancedcelestials/lunar/dimension_settings/aether`.
 
 
 ## Example
